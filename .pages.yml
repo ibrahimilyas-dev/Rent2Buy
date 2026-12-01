@@ -52,14 +52,16 @@ content:
         label: Feature on homepage
         type: boolean
       - name: image
-        label: Main photo
+        label: Main vehicle photo
         type: image
-      - name: image2
-        label: Second photo
+        required: true
+      - name: gallery
+        label: Additional vehicle photos
         type: image
-      - name: image3
-        label: Third photo
-        type: image
+        description: Upload all additional vehicle photos here.
+        options:
+          multiple: true
+          unique: true
       - name: description
         label: Vehicle description
         type: text

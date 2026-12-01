@@ -740,3 +740,129 @@ dialog {
     object-fit: cover;
     object-position: center;
 }
+
+/* Vehicle card photo counter */
+
+.car-card .car-image {
+    position: relative;
+}
+
+.photo-count {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background: rgba(0, 0, 0, 0.75);
+    color: white;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    z-index: 2;
+}
+
+/* Vehicle image gallery */
+
+.vehicle-gallery {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #101820;
+    touch-action: pan-y;
+}
+
+.dialog-images .vehicle-gallery img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    object-fit: contain;
+    margin: 0;
+    border-radius: 0;
+}
+
+.gallery-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.65);
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery-arrow.prev {
+    left: 12px;
+}
+
+.gallery-arrow.next {
+    right: 12px;
+}
+
+.gallery-counter {
+    position: absolute;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.75);
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.gallery-arrow:hover {
+    background: rgba(0, 0, 0, 0.9);
+}
+
+/* Mobile listing improvements */
+
+@media (max-width: 768px) {
+
+    #carDialog {
+        width: calc(100% - 24px);
+        max-width: 100%;
+        max-height: 85dvh;
+        overflow-y: auto;
+        border-radius: 16px;
+        padding: 0;
+    }
+
+    #carDialog .dialog-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #carDialog .dialog-images {
+        width: 100%;
+        padding: 0;
+        min-height: 0;
+    }
+
+    #carDialog .vehicle-gallery {
+        aspect-ratio: 4 / 3;
+    }
+
+    #carDialog .dialog-info {
+        padding: 20px;
+    }
+
+    #carDialog .dialog-info h2 {
+        font-size: 24px;
+        line-height: 1.3;
+    }
+
+    .gallery-arrow {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+}
