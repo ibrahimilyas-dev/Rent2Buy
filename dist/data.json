@@ -45,12 +45,13 @@
   ],
   "settings": {
     "business_name": "YOUR RENT TO BUY COMPANY",
-    "phone": "+44 7000 000000",
-    "whatsapp": "447000000000",
-    "email": "hello@example.com",
-    "address": "Your showroom address, United Kingdom",
+    "phone": "07395 417219",
+    "whatsapp": "447395417219",
+    "email": "lease2buyvehicle@gmail.com",
+    "address": "245 Hospital Street, Birmingham, B19 2YF",
     "hero_title": "Your next car. A smarter way to own.",
     "hero_subtitle": "Choose a car you love, pay weekly and work towards ownership. Straightforward options and a team here to help.",
-    "logo": ""
+    "logo": "/images/logo.png",
+    "hero_image": "/images/OAJ1.jpg"
   }
 }
