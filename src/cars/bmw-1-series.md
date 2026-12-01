@@ -1,5 +1,5 @@
 ---
-title: BMW 1 Series Sport
+title: BMW 1 Series
 slug: bmw-1-series-sport
 year: 2016
 weekly_price: 115
