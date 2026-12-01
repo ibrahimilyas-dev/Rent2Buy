@@ -724,3 +724,19 @@ dialog {
 .site-header .brand-text {
     display: none
 }
+
+/* Keep all vehicle images consistent */
+.car-card .car-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+
+.car-card .car-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
