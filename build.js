@@ -16,16 +16,18 @@ fs.cpSync(path.join(root, 'public'), dist, {
 
 const carsDir = path.join(root, 'src/cars');
 
-const cars = fs.readdirSync(carsDir)
-    .filter(f => f.endsWith('.md'))
-    .map(f => {
-        const file = fs.readFileSync(
-            path.join(carsDir, f),
-            'utf8'
-        );
+const cars = fs.existsSync(carsDir)
+    ? fs.readdirSync(carsDir)
+        .filter(f => f.endsWith('.md'))
+        .map(f => {
+            const file = fs.readFileSync(
+                path.join(carsDir, f),
+                'utf8'
+            );
 
-        return matter(file).data;
-    });
+            return matter(file).data;
+        })
+    : [];
 
 const settings = JSON.parse(
     fs.readFileSync(
