@@ -1,6 +1,6 @@
 ---
-title: Honda PCX
-slug: Honda PCX
+title: "Honda PCX 2023 "
+slug: Honda PCX 2023
 year: 2023
 weekly_price: 70
 deposit: 400
